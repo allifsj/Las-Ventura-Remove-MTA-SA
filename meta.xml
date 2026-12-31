@@ -1,0 +1,6 @@
+<meta>
+    <info author="Server" name="Remove Las Venturas (Ilha Norte)" version="1.0.0" type="script" description="Remove toda a Ilha Norte (Las Venturas, Bone County, Tierra Robada, Bayside e pontes de acesso) deixando somente agua continua." />
+    <min_mta_version client="1.6.0" server="1.6.0" />
+    <script src="data.lua" type="client" />
+    <script src="client.lua" type="client" />
+</meta>
